@@ -198,5 +198,9 @@
   "rtsx-js/data/config.json": {
     "op": "add",
     "timestamp": 1796674542113
+  },
+  "rtsx-js/styles/test.css": {
+    "op": "add",
+    "timestamp": 1796674543599
   }
 }
