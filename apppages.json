@@ -172,8 +172,8 @@
     "timestamp": 1796671923800
   },
   "rtsx-js/lib/types.ts": {
-    "op": "add",
-    "timestamp": 1796671928613
+    "op": "update",
+    "timestamp": 1796674538967
   },
   "rtsx-js/components/Checklist.tsx": {
     "op": "update",
