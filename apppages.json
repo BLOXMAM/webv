@@ -174,5 +174,9 @@
   "rtsx-js/lib/types.ts": {
     "op": "add",
     "timestamp": 1796671928613
+  },
+  "rtsx-js/components/Checklist.tsx": {
+    "op": "add",
+    "timestamp": 1796674461222
   }
 }
